@@ -1,0 +1,11 @@
+URL,With HTTPS Score,Without HTTPS Score
+https://www.google.com,0.003531709840043979,0.014292989223456586
+https://www.google.com/search?q=python,0.9999884003427292,1.0
+https://github.com,0.14038425251356942,0.383187874212923
+https://github.com/ALANSHAJU1/scamshield-ai,0.9999999999989628,1.0
+https://www.python.org,0.011549911688560448,0.1897617644845345
+https://www.python.org/downloads/,0.9999999998038083,1.0
+https://scikit-learn.org,0.2774539099390174,0.14822120551396076
+https://scikit-learn.org/stable/modules/,1.0,1.0
+https://www.wikipedia.org,0.005779078521629413,0.013003063116609693
+https://en.wikipedia.org/wiki/Machine_learning,0.9999999999343216,1.0

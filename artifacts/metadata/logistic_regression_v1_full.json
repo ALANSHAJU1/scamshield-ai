@@ -1,0 +1,98 @@
+{
+    "model_name": "logistic_regression_v1_full",
+    "model_version": "1.0.0",
+    "algorithm": "LogisticRegression",
+    "dataset": "PhiUSIIL",
+    "dataset_version": "v1",
+    "created_at": "2026-12-29T16:38:18.651482+00:00",
+    "python_version": "3.12.4",
+    "sklearn_version": "1.10.0",
+    "feature_count": 35,
+    "feature_names": [
+        "url_length",
+        "hostname_length",
+        "path_length",
+        "query_length",
+        "domain_length",
+        "suffix_length",
+        "digit_count",
+        "letter_count",
+        "special_char_count",
+        "dot_count",
+        "hyphen_count",
+        "slash_count",
+        "at_count",
+        "percent_count",
+        "question_mark_count",
+        "equals_count",
+        "ampersand_count",
+        "digit_ratio",
+        "letter_ratio",
+        "special_char_ratio",
+        "subdomain_count",
+        "is_https",
+        "is_domain_ip",
+        "suspicious_keyword_count",
+        "url_entropy",
+        "hostname_entropy",
+        "path_entropy",
+        "query_entropy",
+        "encoded_char_count",
+        "has_encoding",
+        "encoding_ratio",
+        "has_punycode",
+        "has_query",
+        "path_depth",
+        "query_param_count"
+    ],
+    "class_mapping": {
+        "0": "legitimate",
+        "1": "phishing"
+    },
+    "positive_class": 1,
+    "classification_threshold": 0.12,
+    "threshold_selection_strategy": "maximum_validation_f2",
+    "hyperparameters": {
+        "classifier__alpha": 1.0,
+        "classifier__class_weight": "balanced"
+    },
+    "cross_validation": {
+        "strategy": "StratifiedGroupKFold",
+        "n_splits": 5,
+        "random_state": 42,
+        "scoring": "average_precision",
+        "best_score": 0.9985847297192683
+    },
+    "dataset_sizes": {
+        "training": 170215,
+        "validation": 32227,
+        "testing": 32928
+    },
+    "validation_metrics": {
+        "accuracy": 0.9937629937629938,
+        "precision": 0.9919287735064071,
+        "recall": 0.9913513513513513,
+        "f1": 0.9916399783720834,
+        "f2": 0.991466781995409,
+        "false_positive_rate": 0.004801504801504802,
+        "false_negative_rate": 0.008648648648648649,
+        "false_positives": 97,
+        "false_negatives": 104,
+        "brier_score": 0.004474765943266999
+    },
+    "artifact": {
+        "filename": "logistic_regression_v1_full.joblib",
+        "sha256": "0b60be86897a4347c10dcda8182d56c7f37c5014ffe711409bedbdd3d39e7fa8"
+    },
+    "deployment_status": "experimental_only",
+    "test_evaluation_completed": false,
+    "known_limitations": [
+        "Legitimate training URLs all use HTTPS.",
+        "Legitimate training URLs contain no paths.",
+        "Legitimate training URLs contain no query strings.",
+        "Model exhibits structural shortcut learning.",
+        "Failed legitimate URL path sanity checks.",
+        "Independent evaluation is required.",
+        "Model scores are not verified real-world probabilities."
+    ]
+}
